@@ -43,3 +43,5 @@ Microservices
 - product service (product, order)
 - statistic service (log, events: view, buy)
 
+Project architecture: https://drive.google.com/file/d/1foTE1AflskndLz90WHMo_lC87hX0Vk3p/view?usp=sharing
+
