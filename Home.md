@@ -12,6 +12,7 @@ Requirements:
     - scrum
     - Team collaboration/Task/Issue tracking system
     - Continuous integration
+
 Technologies:
 - microservices
 - web + service + persistence
