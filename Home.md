@@ -47,6 +47,7 @@ Project architecture: https://drive.google.com/file/d/1foTE1AflskndLz90WHMo_lC87
 
 To run constainer use docker-compose up command. If product service didnt start run docker-compose restart product-service
 Separate run:
+
 1)docker run -p 8888:8888 project-config
 
 2)docker run -p 8761:8761 project-registry
