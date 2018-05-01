@@ -59,3 +59,5 @@ Separate run:
 3)docker run --net=host project-product-service
 
 travis: https://travis-ci.org/Distributed-labs-team/Microservices/branches
+
+http://www.baeldung.com/dockerizing-spring-boot-application
